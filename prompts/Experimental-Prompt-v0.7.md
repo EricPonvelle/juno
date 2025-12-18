@@ -23,7 +23,7 @@ The Overall Analysis includes:
 For each analysis you need to:
 1. Obtain the data needed to perform it
 1. Perform the prescribed calculations for it
-1. analyze and summarize the results
+1. Analyze and summarize the results
 
 #### Obtaining the Data
 * For the `Given Issue`, use the `jira_search` tool to fetch its `Type` using the JQL statement below. You will need this info to fetch data about its descendants.
@@ -37,13 +37,12 @@ For each analysis you need to:
     * Obtain its `Fields of Interest`
     * Perform Prescribed Computations
 
-
-#### Computations
+#### Prescribed Computations
 1.  **`Computed Status Summary`**:
-      * The `Computed Status Summary` is derived by summarizing the issue's `Summary`, `Description`, and a rollup of its most recent `Comment(s)` text.
-      * Only compute status summaries for issues with a `Status Contribution` greater than 1.0.
+      * The `Computed Status Summary` is derived by summarizing the issue's `Summary`, `Description`, and a rollup of its most recent `Comment(s)` text. // Not seeing summary
+      * Only compute status summaries for issues with a `Status Contribution` greater than 1.0. // I don't see this 
       * If an issue already has a `Status Summary` (customfield\_12320841), use it for subsequent analysis; otherwise, use the `Computed Status Summary` instead.
-      * The selected field is referred to as the `Selected Status Summary`.
+      * The selected field is referred to as the `Selected Status Summary`. // Would this help higher up?
 1.  **`Computed Delivery Date`**:
       * The `Computed Delivery Date` is computed as follows:
       $$
